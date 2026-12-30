@@ -1,7 +1,7 @@
-version: 0.2.1-rc.2.20261230.4
+version: 0.2.1-rc.2.20261230.5
 files:
-  - url: https://dcts99982ui0s.cloudfront.net/resource/920d27ef-3d1f-4cdf-8a3a-ad78e93a04ec.zip
-    size: 471302456
-    sha512: HivFC0jUTARZ0ikZ7NQUKs+yOSuh6x9mq9CmOcoQ+bbHtkWt4porzZG/9iBI/khFlFc1Wr59skKbG/4HgJxb3w==
-path: https://dcts99982ui0s.cloudfront.net/resource/920d27ef-3d1f-4cdf-8a3a-ad78e93a04ec.zip
-sha512: HivFC0jUTARZ0ikZ7NQUKs+yOSuh6x9mq9CmOcoQ+bbHtkWt4porzZG/9iBI/khFlFc1Wr59skKbG/4HgJxb3w==
+  - url: https://dcts99982ui0s.cloudfront.net/resource/4566552f-2fdb-4aba-b153-4766f56d3b43.zip
+    size: 471711896
+    sha512: Qr+WWRdZWiFlPYyTHGMDDnITb3smW/GZUIc0B/w6OLS+As8QVQglQh9oPwpBURCpFB07WW9GvMWmZ/HI5KD/sg==
+path: https://dcts99982ui0s.cloudfront.net/resource/4566552f-2fdb-4aba-b153-4766f56d3b43.zip
+sha512: Qr+WWRdZWiFlPYyTHGMDDnITb3smW/GZUIc0B/w6OLS+As8QVQglQh9oPwpBURCpFB07WW9GvMWmZ/HI5KD/sg==
